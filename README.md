@@ -10,6 +10,8 @@ Inventory planning is often a manual review of a spreadsheet. This automation tu
 
 **Status:** Live scheduled automation — verified via local execution and GitHub Actions (processes 10 SKUs and flags 5 exceptions in no more than 1 minute per run vs. a 15-minute manual review baseline).
 
+**Live Interactive Simulator:** [Try E-Commerce SKU Sentinel on Streamlit Community Cloud](https://jomella-sku-sentinel.streamlit.app/) *(runs in-browser on generic sample data — no login or private Google Sheet credentials required)*
+
 ## What it replaces
 
 **Before:** An operator manually reviews a SKU spreadsheet, estimates days of stock remaining, checks unit margin after platform fees and ad spend, prepares an action list, and sends follow-up messages.
